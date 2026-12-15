@@ -293,7 +293,7 @@ Map<String, int> createNewOrder(
     return {'nextOrderId': nextOrderId, 'nextTransactionId': nextTransactionId};
   }
 
-  double totalPrice = selectedProduct.price + orderQuantity;
+  double totalPrice = selectedProduct.price * orderQuantity;
 
   // Create order
   Order newOrder = Order(
